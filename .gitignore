@@ -1,0 +1,20 @@
+# 本地配置（含文档 ID、推送地址等私有信息），不入库
+config/audience.yaml
+config/*.local.yaml
+
+# 产出物
+outputs/
+*.html
+!examples/*.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
